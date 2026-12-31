@@ -14,8 +14,6 @@ Basic classes to handle and report errors.
 
 ## Project Status
 
-[![ishiko-cpp](https://circleci.com/gh/ishiko-cpp/errors.svg?style=shield)](https://circleci.com/gh/ishiko-cpp/errors)
-
 This project is in early development and not ready for public use yet. 
 
 
